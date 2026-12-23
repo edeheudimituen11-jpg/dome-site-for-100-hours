@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>DEMO: 100 Hours | Nigerian &amp; African Food Lounge</title>
+<meta name="description" content="100 Hours is a Nigerian and African restaurant, bar and lounge serving amala with ewedu and gbegiri, peppered guinea fowl, soups and rice, with old-school music, football and live nights.">
+<link href="https://fonts.googleapis.com/css2?family=Shrikhand&family=Poppins:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--night:#14070f;--plum:#2a0d22;--sun:#ffb703;--fire:#ff4d2d;--pink:#ff2e88;--leaf:#12b886;--cream:#fff4e0}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:Poppins,system-ui,sans-serif;background:var(--night);color:var(--cream);line-height:1.6;overflow-x:hidden}
+h1,h2,h3{font-family:Shrikhand,Georgia,serif;font-weight:400;line-height:1.15}
+a{color:inherit}
+nav{position:sticky;top:0;z-index:9;display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px;padding:12px 6vw;background:rgba(20,7,15,.92)}
+nav b{font-family:Shrikhand,serif;font-weight:400;color:var(--sun);font-size:1.3rem}
+nav a{text-decoration:none;margin-left:14px;font-size:.9rem}
+.hero{min-height:88vh;display:grid;place-content:center;text-align:center;padding:40px 6vw;
+background:linear-gradient(rgba(20,7,15,.55),rgba(20,7,15,.92)),url("https://commons.wikimedia.org/wiki/Special:FilePath/Jollof%20Rice%20with%20Stew.jpg?width=1600") center/cover,radial-gradient(circle at 20% 20%,var(--pink),transparent 50%),radial-gradient(circle at 80% 70%,var(--fire),var(--plum) 60%)}
+h1{font-size:clamp(4rem,19vw,13rem);background:linear-gradient(90deg,var(--sun),var(--fire),var(--pink),var(--sun));background-size:300%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:flow 7s linear infinite;padding:.05em .1em;filter:drop-shadow(0 6px 0 rgba(0,0,0,.45))}
+@keyframes flow{to{background-position:300%}}
+.tag{font-size:clamp(1rem,3vw,1.5rem);font-weight:500}
+.btn{display:inline-block;margin:26px 6px 0;padding:13px 30px;border-radius:50px;background:var(--fire);color:#fff;font-weight:700;text-decoration:none;transition:transform .2s}
+.btn:hover{transform:translateY(-4px) rotate(-2deg)}
+.btn.alt{background:var(--leaf)}
+.strip{background:var(--sun);color:var(--night);font-weight:700;padding:12px;white-space:nowrap;overflow:hidden;transform:rotate(-1deg) scale(1.02)}
+.strip span{display:inline-block;animation:slide 22s linear infinite}
+@keyframes slide{to{transform:translateX(-50%)}}
+section{padding:72px 6vw;max-width:1200px;margin:auto}
+h2{font-size:clamp(2rem,6vw,3.4rem);color:var(--sun);margin-bottom:18px}
+.intro{max-width:760px;font-size:1.08rem}
+.grid{display:grid;gap:24px;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));margin-top:32px}
+.card{background:var(--plum);border-radius:22px;overflow:hidden;border:2px solid rgba(255,183,3,.25);transition:transform .25s,border-color .25s}
+.card:hover{transform:translateY(-8px);border-color:var(--pink)}
+.pic{height:230px;position:relative;display:grid;place-items:center;font-size:5rem;background:linear-gradient(135deg,var(--pink),var(--fire) 55%,var(--sun))}
+.pic img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.card div.txt{padding:20px}
+.card h3{font-size:1.4rem;margin-bottom:8px;color:var(--cream)}
+.band{background:linear-gradient(135deg,#5b0f3b,#0b4a3a)}
+footer{padding:40px 6vw;text-align:center;font-size:.85rem;background:#0a0307}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+form input,form select{display:block;width:100%;padding:12px;border-radius:12px;border:0;font:inherit;background:var(--cream);color:var(--night)}
+</style>
+</head>
+<body>
+<div style="background:var(--leaf);color:#04140d;text-align:center;font-weight:700;padding:6px 12px;font-size:.85rem">DEMO SITE: sample details and photos. No bookings are taken.</div>
+<nav><b>100 Hours</b><span><a href="#menu">Food</a><a href="#vibe">Vibe</a><a href="#visit">Visit</a></span></nav>
+
+<header class="hero">
+  <p class="tag">Food • Drinks • Good Times</p>
+  <h1>100 Hours</h1>
+  <p class="tag">Nigerian &amp; African flavours, casual bar and lounge energy.</p>
+  <p><a class="btn" href="#menu">Taste the menu</a><a class="btn alt" href="#visit">Plan a visit</a></p>
+</header>
+
+<div class="strip"><span>AMALA ★ EWEDU ★ GBEGIRI ★ GUINEA FOWL ★ SEAFOOD OKRA ★ NIGERIAN RICE ★ OLD-SCHOOL MUSIC ★ FOOTBALL ★ LIVE NIGHTS ★&nbsp;AMALA ★ EWEDU ★ GBEGIRI ★ GUINEA FOWL ★ SEAFOOD OKRA ★ NIGERIAN RICE ★ OLD-SCHOOL MUSIC ★ FOOTBALL ★ LIVE NIGHTS ★&nbsp;</span></div>
+
+<section>
+  <h2>Welcome to 100 Hours</h2>
+  <p class="intro">At 100 Hours, traditional Nigerian dining meets the easy buzz of a bar and lounge. We specialise in Nigerian and African cuisine, from rich native soups to well-loved rice dishes. Come for the amala, stay for the old-school music, the football and the live music on selected evenings.</p>
+</section>
+
+<section id="menu">
+  <h2>From Our Kitchen</h2>
+  <div class="grid">
+    <article class="card"><div class="pic">🍲<img src="https://commons.wikimedia.org/wiki/Special:FilePath/Amala%20and%20Gbegiri%20with%20Ewedu%20soup.jpg?width=900" alt="Amala with ewedu and gbegiri" onerror="this.remove()"></div>
+      <div class="txt"><h3>Amala, Ewedu &amp; Gbegiri</h3><p>A firm guest favourite. Soft amala with silky ewedu and hearty bean gbegiri, best with assorted meat or goat meat.</p></div></article>
+    <article class="card"><div class="pic">🍗<img src="https://commons.wikimedia.org/wiki/Special:FilePath/Flame-grilled%20PERi-PERi%20chicken.jpg?width=900" alt="Illustrative photo: grilled chicken" onerror="this.remove()"></div>
+      <div class="txt"><h3>Peppered Guinea Fowl</h3><p>A bold Nigerian speciality, coated in pepper and full of flavour. Perfect with a cold drink.</p></div></article>
+    <article class="card"><div class="pic">🦐<img src="https://commons.wikimedia.org/wiki/Special:FilePath/Amala%20and%20Seafood%20Okro.jpg?width=900" alt="Seafood okra served with amala" onerror="this.remove()"></div>
+      <div class="txt"><h3>Seafood Okra &amp; Soups</h3><p>Traditional soups and stews, including a generous seafood okra that draws just right.</p></div></article>
+    <article class="card"><div class="pic">🍛<img src="https://commons.wikimedia.org/wiki/Special:FilePath/Jollof%20Rice%20with%20Stew.jpg?width=900" alt="Nigerian rice with stew" onerror="this.remove()"></div>
+      <div class="txt"><h3>Nigerian Rice Dishes</h3><p>Home-style rice preparations with rich stew, made for big appetites.</p></div></article>
+  </div>
+</section>
+
+<div class="band" id="vibe"><section>
+  <h2>The Vibe</h2>
+  <p class="intro">Sit indoors or out. Relax downstairs, or bring the whole crew upstairs.</p>
+  <div class="grid">
+    <article class="card"><div class="pic">🛋️<img src="https://commons.wikimedia.org/wiki/Special:FilePath/Interior%20of%20the%20Lagos%20Oriental%20Hotel%20in%20Victoria%20Island%2C%20Lagos%20State.%20Nigeria%20%286%29.jpg?width=900" alt="Illustrative photo: ground floor" onerror="this.remove()"></div><div class="txt"><h3>Chill Downstairs</h3><p>A relaxed ground floor for easy meals and unhurried conversation.</p></div></article>
+    <article class="card"><div class="pic">🥂<img src="https://commons.wikimedia.org/wiki/Special:FilePath/BIMA%20RESTAURANT%2C%20GOMBE.jpg?width=900" alt="Illustrative photo: upper floor" onerror="this.remove()"></div><div class="txt"><h3>Gather Upstairs</h3><p>Room for social gatherings, groups and celebrations.</p></div></article>
+    <article class="card"><div class="pic">🌴<img src="https://commons.wikimedia.org/wiki/Special:FilePath/Restaurant%20Bogov%C3%AB%20-%20outdoor%20seating%20area.jpg?width=900" alt="Illustrative photo: outdoor seating" onerror="this.remove()"></div><div class="txt"><h3>Open-Air Seats</h3><p>Fresh air, good food and your favourite people.</p></div></article>
+    <article class="card"><div class="pic">⚽<img src="https://commons.wikimedia.org/wiki/Special:FilePath/Onikan%20Stadium.jpg?width=900" alt="Football stadium" onerror="this.remove()"></div><div class="txt"><h3>Match Day</h3><p>Catch football with a crowd that feels every goal.</p></div></article>
+    <article class="card"><div class="pic">🎷<img src="https://commons.wikimedia.org/wiki/Special:FilePath/Live%20music%20show%20called%20Afropolitan%20vibes%20at%20freedom%20park.%20Lagos%20Nigeria.jpg?width=900" alt="Live music in Lagos" onerror="this.remove()"></div><div class="txt"><h3>Old-School &amp; Live</h3><p>Classic tunes set the mood, with live music on certain evenings.</p></div></article>
+  </div>
+</section></div>
+
+<section id="visit" style="text-align:center">
+  <h2>Come Hungry</h2>
+  <p>📍 <strong>Sample address, Lagos</strong><br>🕒 <strong>Sample hours: 12 noon to 11 pm daily</strong><br>📞 <strong>Sample phone: 0800 000 0000</strong></p>
+  <form id="demo" style="max-width:420px;margin:28px auto 0;display:grid;gap:12px;text-align:left">
+    <label>Name<input required></label>
+    <label>Date<input type="date" required></label>
+    <label>Guests<input type="number" min="1" max="50" value="2" required></label>
+    <label>Seating<select><option>Indoors, ground floor</option><option>Upper floor (groups)</option><option>Outdoors</option></select></label>
+    <button class="btn" style="border:0;cursor:pointer;font:700 1rem Poppins,sans-serif">Try a demo booking</button>
+    <p id="msg" role="status" style="text-align:center"></p>
+  </form>
+</section>
+
+<footer>
+  <p>© <span id="y">2026</span> 100 Hours Food Lounge</p>
+  <p>All photos are illustrative, from Wikimedia Commons (authors and licences at each link):
+  <a href="https://commons.wikimedia.org/wiki/File:Amala_and_Gbegiri_with_Ewedu_soup.jpg">amala and gbegiri (Bukky658)</a>,
+  <a href="https://commons.wikimedia.org/wiki/File:Amala_and_Seafood_Okro.jpg">seafood okra</a>,
+  <a href="https://commons.wikimedia.org/wiki/File:Jollof_Rice_with_Stew.jpg">rice and stew</a>, <a href="https://commons.wikimedia.org/wiki/File:Flame-grilled_PERi-PERi_chicken.jpg">guinea fowl</a>, <a href="https://commons.wikimedia.org/wiki/File:Interior_of_the_Lagos_Oriental_Hotel_in_Victoria_Island%2C_Lagos_State._Nigeria_%286%29.jpg">ground floor</a>, <a href="https://commons.wikimedia.org/wiki/File:BIMA_RESTAURANT%2C_GOMBE.jpg">upstairs</a>, <a href="https://commons.wikimedia.org/wiki/File:Restaurant_Bogov%C3%AB_-_outdoor_seating_area.jpg">outdoor</a>, <a href="https://commons.wikimedia.org/wiki/File:Onikan_Stadium.jpg">football</a>, <a href="https://commons.wikimedia.org/wiki/File:Live_music_show_called_Afropolitan_vibes_at_freedom_park._Lagos_Nigeria.jpg">live music</a>.</p>
+</footer>
+<script>document.getElementById('y').textContent=new Date().getFullYear();document.getElementById('demo').addEventListener('submit',e=>{e.preventDefault();document.getElementById('msg').textContent='Demo only: nothing was sent and no table is booked.'})</script>
+</body>
+</html>
